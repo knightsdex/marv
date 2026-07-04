@@ -18880,7 +18880,7 @@ function yx() {
                 variants: kr,
                 children: [
                   E.jsx("a", {
-                    href: "https://t.me/marv_portal",
+                    href: "https://t.me/marvfrog_portal",
                     target: "_blank",
                     children: E.jsx("img", {
                       src: "/images/social1.png",
@@ -18890,7 +18890,7 @@ function yx() {
                     }),
                   }),
                   E.jsx("a", {
-                    href: "http://x.com/marcoin_X",
+                    href: "http://x.com/marvfrogcoin",
                     target: "_blank",
                     children: E.jsx("img", {
                       src: "/images/social2.png",
@@ -19271,7 +19271,7 @@ function xx() {
           className: "flex items-center gap-2 md:pr-0 pr-5",
           children: [
             E.jsx("a", {
-              href: "https://t.me/marv_portal",
+              href: "https://t.me/marvfrog_portal",
               target: "_blank",
               children: E.jsx("img", {
                 src: "/images/social1.png",
@@ -19281,7 +19281,7 @@ function xx() {
               }),
             }),
             E.jsx("a", {
-              href: "http://x.com/marcoin_X",
+              href: "http://x.com/marvfrogcoin",
               target: "_blank",
               children: E.jsx("img", {
                 src: "/images/social2.png",
@@ -19623,7 +19623,7 @@ function wx() {
             children: "BUY NOW",
           }),
           E.jsx("a", {
-            href: "https://t.me/marv_portal",
+            href: "https://t.me/marvfrog_portal",
             target: "_blank",
             children: E.jsx("img", {
               src: "/images/social1.png",
@@ -19633,7 +19633,7 @@ function wx() {
             }),
           }),
           E.jsx("a", {
-            href: "http://x.com/marcoin_X",
+            href: "http://x.com/marvfrogcoin",
             target: "_blank",
             children: E.jsx("img", {
               src: "/images/social2.png",
